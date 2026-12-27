@@ -1,0 +1,2 @@
+275a021bbfb6489e54d471899f7db9d1663fc695ec2fe2a2c4538aabf651fd0f EICAR test file
+f873eef4f852e335da367d76ce7f1973c15b8ffebf532b064df4bc691cd51a87 My test file
